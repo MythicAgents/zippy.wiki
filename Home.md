@@ -5,4 +5,4 @@ This agent is basic - yet interesting - as it provides the full power of a game 
 Fun things like - showing a ransom screen can be quickly and simply achieved.
 
 
-![Ransom Screen](https://imgur.com/a/FMJkEje)
+![Ransom Screen](https://i.imgur.com/Renrf32.png)
